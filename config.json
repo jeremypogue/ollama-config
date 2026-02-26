@@ -1,0 +1,17 @@
+{
+  "host": "0.0.0.0",
+  "integrations": {
+    "openclaw": {
+      "models": [
+        "kimi-k2.5:cloud",
+        "glm-5:cloud",
+        "minimax-m2.1:cloud",
+        "qwen3-vl:235b-instruct-cloud",
+        "qwen3-vl:latest-32k",
+        "qwen3-vl"
+      ]
+    }
+  },
+  "last_model": "kimi-k2.5:cloud",
+  "last_selection": "launch"
+}

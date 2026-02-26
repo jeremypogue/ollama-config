@@ -1,0 +1,16 @@
+[Unit]
+Description=Ollama Service
+After=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/ollama serve
+User=ollama
+Group=ollama
+Environment="HOME=/home/vision"
+Restart=always
+RestartSec=3
+Environment="PATH=/home/vision/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.4.13.0_x64__8wekyb3d8bbwe:/mnt/c/Python312/Scripts/:/mnt/c/Python312/:/mnt/c/Program Files/VanDyke Software/Clients/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Go/bin:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/GitHub CLI/:/mnt/c/Users/jeremypogue/.local/bin:/mnt/c/Users/jeremypogue/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/jeremypogue/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Program Files/Inkscape/bin:/mnt/c/Program Files (x86)/Nmap:/mnt/c/Users/jeremypogue/AppData/Local/Programs/Microsoft VS Code Insiders/bin:/mnt/c/Users/jeremypogue/go/bin:/mnt/c/Users/jeremypogue/AppData/Local/Programs/Ollama:/mnt/c/Users/jeremypogue/AppData/Roaming/Python/Python312/Scripts:/mnt/c/Users/jeremypogue/.lmstudio/bin:/mnt/c/Users/jeremypogue/go/bin:/mnt/c/Users/jeremypogue/AppData/Local/Microsoft/WinGet/Packages/Anthropic.ClaudeCode_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/jeremypogue/AppData/Roaming/npm:/mnt/c/Users/jeremypogue/AppData/Local/Microsoft/WinGet/Packages/jqlang.jq_Microsoft.Winget.Source_8wekyb3d8bbwe:/snap/bin"
+Environment="OLLAMA_HOST=0.0.0.0:11434"
+
+[Install]
+WantedBy=default.target
